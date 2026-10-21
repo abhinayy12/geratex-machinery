@@ -9,7 +9,7 @@ export default function Contact({ data }: ContactProps) {
         <h2 className="text-5xl font-black tracking-[-0.055em] text-white md:text-6xl">{data.title}</h2>
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-8 text-white/72">{data.text}</p>
         <a href={`mailto:${data.email}`} className="btn-primary mt-9 inline-flex">{data.button}</a>
-        <p className="mt-6 text-white/70">mail: {data.email}</p>
+        <p className="mt-6 text-white/70">{data.email}</p>
       </div>
     </section>
   );
