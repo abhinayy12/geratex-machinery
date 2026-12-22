@@ -182,7 +182,7 @@ export const translations = {
       ],
     },
     why: {
-      eyebrow: "04 / Technology",
+      eyebrow: "02 / Technology",
       title: "Why Geratex?",
       subtitle:
         "Built for production lines that demand performance, consistency and sustainable operation.",
@@ -196,7 +196,7 @@ export const translations = {
       ],
     },
     installations: {
-      eyebrow: "05 / Global Reach",
+      eyebrow: "03 / Global Reach",
       title: "Worldwide Installations",
       text: "Geratex solutions have been installed across countries including USA, Germany, Brazil, Turkey, Egypt, Bangladesh and India.",
       quote:
@@ -204,7 +204,7 @@ export const translations = {
       author: "— Marcel Imaizumi, COO, Vicunha Textiles, Brazil",
     },
     testimonials: {
-      eyebrow: "06 / Testimonials",
+      eyebrow: "04 / Testimonials",
       title: "What Clients Say",
       subtitle:
         "Trusted by textile manufacturers across the world for efficiency, versatility and sustainability.",
@@ -230,7 +230,7 @@ export const translations = {
       ],
     },
     contact: {
-      eyebrow: "07 / Contact",
+      eyebrow: "05 / Contact",
       title: "Contact Geratex",
       text: "Ready to upgrade your textile processing line?",
       email: "info@geratex-india.com",
@@ -499,7 +499,7 @@ export const translations = {
       ],
     },
     why: {
-      eyebrow: "04 / Technologie",
+      eyebrow: "02 / Technologie",
       title: "Warum Geratex?",
       subtitle:
         "Entwickelt für Produktionslinien, die Leistung, Beständigkeit und nachhaltigen Betrieb verlangen.",
@@ -513,7 +513,7 @@ export const translations = {
       ],
     },
     installations: {
-      eyebrow: "05 / Weltweite Präsenz",
+      eyebrow: "03 / Weltweite Präsenz",
       title: "Weltweite Installationen",
       text: "Geratex-Lösungen sind in den USA, Deutschland, Brasilien, der Türkei, Ägypten, Bangladesch und Indien installiert.",
       quote:
@@ -521,7 +521,7 @@ export const translations = {
       author: "— Marcel Imaizumi, COO, Vicunha Textiles, Brasilien",
     },
     testimonials: {
-      eyebrow: "06 / Kundenstimmen",
+      eyebrow: "04 / Kundenstimmen",
       title: "Was Kunden sagen",
       subtitle:
         "Weltweit von Textilherstellern für Effizienz, Vielseitigkeit und Nachhaltigkeit geschätzt.",
@@ -547,7 +547,7 @@ export const translations = {
       ],
     },
     contact: {
-      eyebrow: "07 / Kontakt",
+      eyebrow: "05 / Kontakt",
       title: "Kontakt Geratex",
       text: "Bereit, Ihre Textilverarbeitung zu modernisieren?",
       email: "info@geratex-india.com",
@@ -816,7 +816,7 @@ export const translations = {
       ],
     },
     why: {
-      eyebrow: "04 / Tecnologia",
+      eyebrow: "02 / Tecnologia",
       title: "Por que Geratex?",
       subtitle:
         "Criado para linhas de produção que exigem desempenho, consistência e operação sustentável.",
@@ -830,7 +830,7 @@ export const translations = {
       ],
     },
     installations: {
-      eyebrow: "05 / Presença Global",
+      eyebrow: "03 / Presença Global",
       title: "Instalações Globais",
       text: "As soluções Geratex foram instaladas em países como EUA, Alemanha, Brasil, Turquia, Egito, Bangladesh e Índia.",
       quote:
@@ -838,7 +838,7 @@ export const translations = {
       author: "— Marcel Imaizumi, COO, Vicunha Textiles, Brasil",
     },
     testimonials: {
-      eyebrow: "06 / Depoimentos",
+      eyebrow: "04 / Depoimentos",
       title: "O que os clientes dizem",
       subtitle:
         "Confiado por fabricantes têxteis ao redor do mundo pela eficiência, versatilidade e sustentabilidade.",
@@ -864,7 +864,7 @@ export const translations = {
       ],
     },
     contact: {
-      eyebrow: "07 / Contato",
+      eyebrow: "05 / Contato",
       title: "Contato Geratex",
       text: "Pronto para atualizar sua linha de processamento têxtil?",
       email: "info@geratex-india.com",

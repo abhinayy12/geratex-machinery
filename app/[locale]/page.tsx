@@ -22,11 +22,11 @@ export default async function Home({ params }: PageProps) {
       <Navbar t={t} locale={selectedLocale} />
       <Hero t={t.hero} />
       <About data={t.about} />
-      <Products data={t.products} locale={selectedLocale} />
+      {/* <Products data={t.products} locale={selectedLocale} />
       <Applications
         data={t.applications}
         locale={selectedLocale}
-      />
+      /> */}
       <WhyGeratex data={t.why} />
       <Installations data={t.installations} />
       <Testimonials data={t.testimonials} />

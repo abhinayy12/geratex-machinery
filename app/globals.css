@@ -28,102 +28,98 @@ body {
 }
 
 /* -------------------------------------------------
-   Premium hero crossfade slideshow
+   Premium hero crossfade slideshow - 6 images
 -------------------------------------------------- */
 
 .hero-slide {
   background-position: center;
   background-repeat: no-repeat;
-  background-size: cover;
+  background-size: 100% auto;
   opacity: 0;
   will-change: opacity, transform;
-  transform: scale(1);
+  animation: heroCrossfade 48s linear infinite;
 }
 
-/*
-  Adjust these positions individually depending on
-  the main subject in each image.
-*/
+/* Image 1 */
 .hero-slide-one {
   background-image: url("/images/hero1.png");
   background-position: center 48%;
-  animation: heroSlideOne 18s ease-in-out infinite;
+  animation-delay: -1s;
 }
 
+/* Image 2 */
 .hero-slide-two {
   background-image: url("/images/hero2.png");
   background-position: center 45%;
-  animation: heroSlideTwo 18s ease-in-out infinite;
+  animation-delay: 7s;
 }
 
-/*
-  Each image remains fully visible for several
-  seconds and overlaps during the crossfade.
-*/
-@keyframes heroSlideOne {
-  0% {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  42% {
-    opacity: 1;
-    transform: scale(1.025);
-  }
-
-  52% {
-    opacity: 0;
-    transform: scale(1.04);
-  }
-
-  90% {
-    opacity: 0;
-    transform: scale(1);
-  }
-
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
+/* Image 3 */
+.hero-slide-three {
+  background-image: url("/images/hero3.png");
+  background-position: center;
+  animation-delay: 15s;
 }
 
-@keyframes heroSlideTwo {
+/* Image 4 */
+.hero-slide-four {
+  background-image: url("/images/hero4.png");
+  background-position: center;
+  animation-delay: 23s;
+}
+
+/* Image 5 */
+.hero-slide-five {
+  background-image: url("/images/hero5.png");
+  background-position: center;
+  animation-delay: 31s;
+}
+
+/* Image 6 */
+.hero-slide-six {
+  background-image: url("/images/hero6.png");
+  background-position: center;
+  animation-delay: 39s;
+}
+
+/* Smooth crossfade with subtle zoom */
+@keyframes heroCrossfade {
   0% {
     opacity: 0;
     transform: scale(1);
   }
 
-  42% {
+  2.083333% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  16.666667% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  18.75% {
     opacity: 0;
     transform: scale(1);
-  }
-
-  52% {
-    opacity: 1;
-    transform: scale(1);
-  }
-
-  90% {
-    opacity: 1;
-    transform: scale(1.025);
   }
 
   100% {
     opacity: 0;
-    transform: scale(1.04);
+    transform: scale(1);
   }
 }
 
-/* Respect reduced-motion accessibility settings */
+/* Accessibility */
 @media (prefers-reduced-motion: reduce) {
-  .hero-slide-one {
+  .hero-slide {
     animation: none;
-    opacity: 1;
+    opacity: 0;
     transform: none;
   }
 
-  .hero-slide-two {
-    display: none;
+  .hero-slide-one {
+    opacity: 1;
   }
 }
 
@@ -332,6 +328,7 @@ body {
 
 .feature-tile p {
   margin-top: 1rem;
+  font-size: 1.1rem;
   font-weight: 750;
   line-height: 1.5;
   color: #343942;

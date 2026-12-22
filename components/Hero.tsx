@@ -12,15 +12,14 @@ export default function Hero({ t }: HeroProps) {
   return (
     <section className="relative isolate h-[calc(100svh-4.5rem)] min-h-[650px] max-h-[820px] overflow-hidden pt-[72px]">
       {/* Crossfade background layers */}
-      <div
-        className="hero-slide hero-slide-one absolute inset-0"
-        aria-hidden="true"
-      />
-
-      <div
-        className="hero-slide hero-slide-two absolute inset-0"
-        aria-hidden="true"
-      />
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="hero-slide hero-slide-one absolute inset-0" />
+        <div className="hero-slide hero-slide-two absolute inset-0" />
+        <div className="hero-slide hero-slide-three absolute inset-0" />
+        <div className="hero-slide hero-slide-four absolute inset-0" />
+        <div className="hero-slide hero-slide-five absolute inset-0" />
+        <div className="hero-slide hero-slide-six absolute inset-0" />
+      </div>
 
       {/* Dark gradient for text visibility */}
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(25,22,20,0.78)_0%,rgba(25,22,20,0.52)_43%,rgba(25,22,20,0.12)_76%,rgba(255,250,244,0.06)_100%)]" />
