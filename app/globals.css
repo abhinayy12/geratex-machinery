@@ -36,8 +36,8 @@ body {
   background-repeat: no-repeat;
   background-size: 100% auto;
   opacity: 0;
-  will-change: opacity, transform;
-  animation: heroCrossfade 48s linear infinite;
+  will-change: opacity;
+  animation: heroCrossfade 30s linear infinite;
 }
 
 /* Image 1 */
@@ -51,62 +51,57 @@ body {
 .hero-slide-two {
   background-image: url("/images/hero2.png");
   background-position: center 45%;
-  animation-delay: 7s;
+  animation-delay: 4s;
 }
 
 /* Image 3 */
 .hero-slide-three {
   background-image: url("/images/hero3.png");
   background-position: center;
-  animation-delay: 15s;
+  animation-delay: 9s;
 }
 
 /* Image 4 */
 .hero-slide-four {
   background-image: url("/images/hero4.png");
   background-position: center;
-  animation-delay: 23s;
+  animation-delay: 14s;
 }
 
 /* Image 5 */
 .hero-slide-five {
   background-image: url("/images/hero5.png");
   background-position: center;
-  animation-delay: 31s;
+  animation-delay: 19s;
 }
 
 /* Image 6 */
 .hero-slide-six {
   background-image: url("/images/hero6.png");
   background-position: center;
-  animation-delay: 39s;
+  animation-delay: 24s;
 }
 
-/* Smooth crossfade with subtle zoom */
+/* Smooth crossfade without zoom */
 @keyframes heroCrossfade {
   0% {
     opacity: 0;
-    transform: scale(1);
   }
 
-  2.083333% {
+  3.333333% {
     opacity: 1;
-    transform: scale(1);
   }
 
   16.666667% {
     opacity: 1;
-    transform: scale(1);
   }
 
-  18.75% {
+  20% {
     opacity: 0;
-    transform: scale(1);
   }
 
   100% {
     opacity: 0;
-    transform: scale(1);
   }
 }
 

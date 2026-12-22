@@ -4,7 +4,7 @@ const icons = ["◌", "◇", "✦", "◎", "→", "✓"];
 
 export default function WhyGeratex({ data }: WhyGeratexProps) {
   return (
-    <section id="technology" className="relative overflow-hidden bg-[#E4EBE3] px-6 py-28 md:px-20">
+    <section id="technology" className="relative overflow-hidden bg-[#F5EEE5] px-6 py-28 md:px-20">
       <div className="absolute right-[-12rem] top-[-12rem] h-[32rem] w-[32rem] rounded-full bg-[#f0a15e]/20 blur-3xl" />
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-center">
         <div className="animate-fade-up">
