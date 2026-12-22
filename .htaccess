@@ -1,0 +1,6 @@
+
+RewriteEngine On
+
+# Redirect non-www to www (HTTPS)
+RewriteCond %{HTTP_HOST} ^geratex-india\.com$ [NC]
+RewriteRule ^(.*)$ https://www.geratex-india.com/$1 [R=301,L]
